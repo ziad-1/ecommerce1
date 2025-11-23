@@ -6,6 +6,11 @@ import "swiper/css/pagination";
 import { Pagination ,Autoplay} from "swiper/modules";
 import { Link } from "react-router-dom";
 
+import hero1 from "../img/banner_Hero1.jpg";
+import hero2 from "../img/banner_Hero2.jpg";
+import hero3 from "../img/banner_Hero3.jpg";
+
+
 export default function HeroSlider() {
   return (
     <div className="hero">
@@ -31,7 +36,7 @@ export default function HeroSlider() {
                 shop now
               </Link>
             </div>
-            <img src="../src/img/banner_Hero1.jpg" alt="" />
+            <img src={hero1} alt="" />
           </SwiperSlide>
           <SwiperSlide>
             <div className="content">
@@ -44,7 +49,7 @@ export default function HeroSlider() {
                 shop now
               </Link>
             </div>
-            <img src="../src/img/banner_Hero2.jpg" alt="" />
+            <img src={hero2} alt="" />
           </SwiperSlide>
           <SwiperSlide>
             <div className="content">
@@ -57,7 +62,7 @@ export default function HeroSlider() {
                 shop now
               </Link>
             </div>
-            <img src="../src/img/banner_Hero3.jpg" alt="" />
+            <img src={hero3} alt="" />
           </SwiperSlide>
         </Swiper>
       </div>
